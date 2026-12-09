@@ -2,7 +2,7 @@
 
 [简体中文](./README.md) | [English](./README_en.md)
 
-A text-to-video workflow prototype for content operations teams.
+AI TTV Workflow is a text-to-video prototype for narrated short videos, with voice synthesis, SRT subtitles, vertical covers, and FFmpeg rendering.
 
 The project combines copy preparation, speech synthesis, subtitle generation, visual configuration, and video rendering in a desktop application. It explores how repetitive production steps can be reduced while keeping human review and approval in the process.
 
