@@ -1,10 +1,36 @@
-# AI TTV Workflow
+# AI TTV Workflow · From script to a narrated short
 
-[简体中文](./README.md) | [English](./README_en.md)
+[简体中文](./README.md)
 
-AI TTV Workflow is a text-to-video prototype for narrated short videos, with voice synthesis, SRT subtitles, vertical covers, and FFmpeg rendering.
+Turn a script into a narrated video in one desktop window. Generate a voiceover and subtitles, choose the visuals, and render the result for educational shorts, tutorials, or narrated clips.
 
-The project combines copy preparation, speech synthesis, subtitle generation, visual configuration, and video rendering in a desktop application. It explores how repetitive production steps can be reduced while keeping human review and approval in the process.
+Public Python source. Script assistance, speech synthesis, and video rendering have separate dependencies. Start with the existing demo to see how the steps fit together.
+
+## Example workflow
+
+Paste a short script you wrote and choose a voice, speaking rate, and volume. Generate the narration and SRT subtitles, listen to the result, then add the author name, avatar, music, and cover before rendering.
+
+## Screenshots and demo
+
+<p align="center">
+  <img src="./assets/images/cover_software.png" alt="Main interface" width="800"/>
+  <br>
+  <em>Main interface: every step of the workflow laid out top to bottom.</em>
+</p>
+
+<p align="center">
+  <img src="./assets/images/cover_video.jpg" alt="Generated cover example" width="300"/>
+  <br>
+  <em>An automatically generated 9:16 vertical cover.</em>
+</p>
+
+<p align="center">
+  <a href="https://www.bilibili.com/video/BV1mzhXzsEJ1" target="_blank">
+    <img src="./assets/images/cover_demo.png" alt="Demo video cover" width="800"/>
+  </a>
+  <br>
+  <em>Demo video cover (click the image to watch the full walkthrough).</em>
+</p>
 
 ## Context
 
@@ -23,29 +49,9 @@ AI TTV Workflow organizes these steps into a visual pipeline for input, editing,
 - **Script intake and refinement**: accept manually entered text or extract a script from a shared video link; AI-assisted rewriting and translation entry points cover dozens of languages, and every rewrite returns to the user for editing and approval
 - **Speech synthesis with fine control**: generate natural voices with Edge TTS across languages and speakers, with adjustable rate, pitch, and volume to match the tone of the content
 - **Synchronized subtitles**: produce SRT subtitles aligned with the generated audio in the same pass — no manual re-timing
-- **Brand visual configuration**: configure a circular avatar, fonts, author name, background music, and video parameters; automatically generate 9:16 vertical covers for short-video platforms
+- **Brand visual configuration**: configure a circular avatar, fonts, author name, background music, and video parameters; automatically generate portrait covers for short-video platforms
 - **Rendering with hardware acceleration**: compose audio, video, subtitles, and covers with FFmpeg, with optional NVIDIA NVENC GPU acceleration to shorten render times
 - **Desktop task management**: preview results and monitor task state in a PyQt5 interface; the browser-assisted features automatically download the `chromedriver` matching the installed Chrome version on first use
-
-## 📸 Screenshots
-
-<p align="center">
-  <a href="https://www.bilibili.com/video/BV1mzhXzsEJ1" target="_blank">
-    <img src="./assets/images/cover_demo.png" alt="Demo video cover" width="800"/>
-  </a>
-  <br>
-  <em>Demo video cover (click the image to watch the full walkthrough).</em>
-</p>
-<p align="center">
-  <img src="./assets/images/cover_software.png" alt="Main interface" width="800"/>
-  <br>
-  <em>Main interface: every step of the workflow laid out top to bottom.</em>
-</p>
-<p align="center">
-  <img src="./assets/images/cover_video.jpg" alt="Generated cover example" width="300"/>
-  <br>
-  <em>An automatically generated 9:16 vertical cover.</em>
-</p>
 
 ## Workflow
 
@@ -130,10 +136,10 @@ The project demonstrates workflow decomposition, service boundaries, and a human
 
 See [LICENSE](./LICENSE).
 
+## Save this project
 
-## Finance and Quantitative Projects
+Star the project to save this narration, subtitle, and rendering workflow for your next video.
 
-If you’re interested in financial markets, quantitative trading, or trading tools, explore my work at [TokiQuantLab](https://github.com/TokiQuantLab).
+## About the author
 
-- [Toki Finance Daily](https://github.com/TokiQuantLab/toki-finance-daily) — A daily market brief with financial news, economic events, and technical data.
-- [TokiQuantLab EA](https://github.com/TokiQuantLab/toki-mt5-trading-assistant) — An MT5 workspace for charting, batch orders, and position management, with a demo-account edition.
+Explore my other tools, MetaTrader projects, and market research on [Toki’s GitHub profile](https://github.com/toki-plus).

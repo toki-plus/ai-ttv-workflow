@@ -1,10 +1,36 @@
-# AI TTV Workflow
+# AI TTV Workflow · 从文案到口播短视频
 
-[简体中文](./README.md) | [English](./README_en.md)
+[English](./README_en.md)
 
-AI TTV Workflow 是用于知识短视频和口播内容的文本转视频原型，支持配音、SRT 字幕、竖屏封面和 FFmpeg 渲染。
+输入一段口播文案，在一个桌面窗口里完成配音、字幕、视觉和渲染。适合做教程、知识短视频和旁白内容，也适合研究一篇文稿怎样变成一套可修改的音视频素材。
 
-项目将文案处理、语音合成、字幕生成、画面配置和视频渲染整合在一个桌面应用中，用于验证如何减少短视频生产中的重复操作，同时保留人工编辑和确认环节。
+公开 Python 源码。文案辅助、语音合成和视频渲染分别有依赖，安装前可先看现有演示。
+
+## 实际使用示例
+
+先贴一小段自己的文案，选发音人、语速和音量，生成配音与 SRT。试听后再配置作者名、头像、配乐和封面，最后渲染成片。
+
+## 界面与操作演示
+
+<p align="center">
+  <img src="./assets/images/cover_software.png" alt="软件主界面" width="800"/>
+  <br>
+  <em>软件主界面：工作流的每个步骤从上到下一目了然。</em>
+</p>
+
+<p align="center">
+  <img src="./assets/images/cover_video.jpg" alt="生成的封面示例" width="300"/>
+  <br>
+  <em>自动生成的 9:16 竖屏封面示例。</em>
+</p>
+
+<p align="center">
+  <a href="https://www.bilibili.com/video/BV1mzhXzsEJ1" target="_blank">
+    <img src="./assets/images/cover_demo.png" alt="演示视频封面" width="800"/>
+  </a>
+  <br>
+  <em>演示视频封面（点击图片跳转观看完整演示）。</em>
+</p>
 
 ## 项目背景
 
@@ -20,32 +46,12 @@ AI TTV Workflow 将这些步骤组织成可视化流水线，使用户能够在�
 
 ## 主要能力
 
-- **文案获取与加工**：接收手动输入的文案，或粘贴视频分享链接自动提取文本；提供 AI 辅助改写与翻译入口，翻译支持数十种语言，改写结果始终交由用户编辑确认
-- **语音合成与参数调校**：使用 Edge TTS 生成覆盖多语言、多发音人的自然语音，支持语速、音调、音量微调以匹配内容情绪
-- **字幕同步生成**：在生成音频的同时输出与时间轴对齐的 SRT 字幕，无需二次对轴
-- **品牌视觉配置**：配置圆形头像、字体、作者信息、背景音乐与视频参数；自动生成适用于短视频平台的 9:16 竖屏封面
-- **渲染与硬件加速**：使用 FFmpeg 完成音视频合成、字幕嵌入和封面生成，支持 NVIDIA NVENC GPU 加速以缩短渲染时间
-- **桌面任务管理**：在 PyQt5 界面中预览结果、管理任务状态；浏览器辅助功能首次使用时自动下载匹配当前 Chrome 版本的驱动，免去手工配置
-
-## 📸 软件截图
-
-<p align="center">
-  <a href="https://www.bilibili.com/video/BV1mzhXzsEJ1" target="_blank">
-    <img src="./assets/images/cover_demo.png" alt="演示视频封面" width="800"/>
-  </a>
-  <br>
-  <em>演示视频封面（点击图片跳转观看完整演示）。</em>
-</p>
-<p align="center">
-  <img src="./assets/images/cover_software.png" alt="软件主界面" width="800"/>
-  <br>
-  <em>软件主界面：工作流的每个步骤从上到下一目了然。</em>
-</p>
-<p align="center">
-  <img src="./assets/images/cover_video.jpg" alt="生成的封面示例" width="300"/>
-  <br>
-  <em>自动生成的 9:16 竖屏封面示例。</em>
-</p>
+- <strong>文案获取与加工</strong>：接收手动输入的文案，或粘贴视频分享链接自动提取文本；提供 AI 辅助改写与翻译入口，翻译支持数十种语言，改写结果始终交由用户编辑确认
+- <strong>语音合成与参数调校</strong>：使用 Edge TTS 生成覆盖多语言、多发音人的自然语音，支持语速、音调、音量微调以匹配内容情绪
+- <strong>字幕同步生成</strong>：在生成音频的同时输出与时间轴对齐的 SRT 字幕，无需二次对轴
+- <strong>品牌视觉配置</strong>：配置圆形头像、字体、作者信息、背景音乐与视频参数；自动生成适用于短视频平台的 竖版封面
+- <strong>渲染与硬件加速</strong>：使用 FFmpeg 完成音视频合成、字幕嵌入和封面生成，支持 NVIDIA NVENC GPU 加速以缩短渲染时间
+- <strong>桌面任务管理</strong>：在 PyQt5 界面中预览结果、管理任务状态；浏览器辅助功能首次使用时自动下载匹配当前 Chrome 版本的驱动，免去手工配置
 
 ## 工作流
 
@@ -130,10 +136,10 @@ python main.py
 
 See [LICENSE](./LICENSE).
 
+## 收藏项目
 
-## 金融与量化项目
+下次做口播时想用到这套配音、字幕和成片流程，可以点个 Star 收藏。
 
-如果你也关注金融市场、量化交易或交易工具，欢迎查看我在 [TokiQuantLab](https://github.com/TokiQuantLab) 发布的项目。
+## 作者主页
 
-- [Toki Finance Daily · 财经日报](https://github.com/TokiQuantLab/toki-finance-daily) — 财经新闻、经济日历与市场数据，整理成日报长图和研究网页。
-- [TokiQuantLab EA · MT5 交易助手](https://github.com/TokiQuantLab/toki-mt5-trading-assistant) — 在 MT5 图表上绘图、分批挂单和管理仓位，提供模拟账户体验版。
+想看我做的其他工具，或对金融市场和量化交易感兴趣，欢迎访问 [Toki 的 GitHub 主页](https://github.com/toki-plus)。
