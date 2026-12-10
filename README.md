@@ -21,7 +21,7 @@
 <p align="center">
   <img src="./assets/images/cover_video.jpg" alt="生成的封面示例" width="300"/>
   <br>
-  <em>自动生成的 9:16 竖屏封面示例。</em>
+  <em>自动生成的竖版封面示例。</em>
 </p>
 
 <p align="center">
@@ -31,6 +31,42 @@
   <br>
   <em>演示视频封面（点击图片跳转观看完整演示）。</em>
 </p>
+
+## 快速开始
+
+默认视频画面是 1920 × 1080，封面另存为 900 × 1200 图片。
+
+### 环境要求
+
+- Python 3.8+
+- FFmpeg（需加入 `PATH`，可用 `ffmpeg -version` 验证）
+- Google Chrome（仅在启用浏览器辅助功能时需要）
+
+### 安装与启动
+
+1. 克隆仓库并创建虚拟环境：
+
+```bash
+git clone https://github.com/toki-plus/ai-ttv-workflow.git
+cd ai-ttv-workflow
+python -m venv venv
+# Windows: venv\Scripts\activate
+# macOS/Linux: source venv/bin/activate
+```
+
+2. 安装依赖：
+
+```bash
+pip install -r requirements.txt
+```
+
+3. 运行程序：
+
+```bash
+python main.py
+```
+
+首次使用浏览器辅助功能时，程序会自动下载匹配当前 Chrome 版本的 `chromedriver`。界面从上到下的布局即为推荐工作流：获取或输入文案 → 编辑润色 → 选择声音并调整语速/音调/音量 → 生成音频与字幕 → 配置头像、字体、BGM 等参数（有 NVIDIA 显卡可开启 GPU 加速）→ 生成视频与封面。
 
 ## 项目背景
 
@@ -75,50 +111,12 @@ Text input
 
 主要技术：Python、PyQt5、Edge TTS、Selenium、FFmpeg、Pillow。
 
-## 快速开始
-
-### 环境要求
-
-- Python 3.8+
-- FFmpeg（需加入 `PATH`，可用 `ffmpeg -version` 验证）
-- Google Chrome（仅在启用浏览器辅助功能时需要）
-
-### 安装与启动
-
-1. 克隆仓库并创建虚拟环境：
-
-```bash
-git clone https://github.com/toki-plus/ai-ttv-workflow.git
-cd ai-ttv-workflow
-python -m venv venv
-# Windows: venv\Scripts\activate
-# macOS/Linux: source venv/bin/activate
-```
-
-2. 安装依赖：
-
-```bash
-pip install -r requirements.txt
-```
-
-3. 运行程序：
-
-```bash
-python main.py
-```
-
-首次使用浏览器辅助功能时，程序会自动下载匹配当前 Chrome 版本的 `chromedriver`。界面从上到下的布局即为推荐工作流：获取或输入文案 → 编辑润色 → 选择声音并调整语速/音调/音量 → 生成音频与字幕 → 配置头像、字体、BGM 等参数（有 NVIDIA 显卡可开启 GPU 加速）→ 生成视频与封面。
-
 ## 使用边界
 
 - AI 生成或改写的内容应由用户审核后再发布。
 - 浏览器自动化依赖第三方页面结构，页面变更可能影响相关功能。
 - 用户应确保输入文本、音视频素材和发布内容拥有合法使用权。
 - 当前版本尚未建立完整的自动化测试与 CI。
-
-## 项目价值
-
-本项目展示了对内容生产流程的拆解、服务模块边界设计，以及将人工确认点保留在自动化流程中的产品思考：文案编辑、声音选择、参数配置等环节均保留人工决策入口，自动化只负责重复性的传递与渲染。
 
 ## 📂 更多项目
 
@@ -132,14 +130,12 @@ python main.py
 - [AB-Video-Deduplicator](https://github.com/toki-plus/AB-Video-Deduplicator) — 基于高帧率抽帧混合的视频再创作实验工具
 - [netease-downloader](https://github.com/toki-plus/netease-downloader) — 网易云音乐下载桌面应用：扫码登录、下载队列、ID3 元数据写入
 
-## License
+## 联系我
 
-See [LICENSE](./LICENSE).
+如果这个项目帮你做出了第一条口播视频，或者省了对字幕的时间，欢迎点个 Star。你平时怎么做口播？也欢迎来交流。
 
-## 收藏项目
+[我的 GitHub 主页](https://github.com/toki-plus)上有联系方式和其他项目。有合作想法也可以发邮件给我。
 
-下次做口播时想用到这套配音、字幕和成片流程，可以点个 Star 收藏。
+## 许可证
 
-## 作者主页
-
-想看我做的其他工具，或对金融市场和量化交易感兴趣，欢迎访问 [Toki 的 GitHub 主页](https://github.com/toki-plus)。
+详见仓库中的 [LICENSE](./LICENSE)。

@@ -21,7 +21,7 @@ Paste a short script you wrote and choose a voice, speaking rate, and volume. Ge
 <p align="center">
   <img src="./assets/images/cover_video.jpg" alt="Generated cover example" width="300"/>
   <br>
-  <em>An automatically generated 9:16 vertical cover.</em>
+  <em>An automatically generated portrait cover.</em>
 </p>
 
 <p align="center">
@@ -31,6 +31,42 @@ Paste a short script you wrote and choose a voice, speaking rate, and volume. Ge
   <br>
   <em>Demo video cover (click the image to watch the full walkthrough).</em>
 </p>
+
+## Quick Start
+
+The default video frame is 1920 × 1080. The cover is saved separately as a 900 × 1200 image.
+
+### Requirements
+
+- Python 3.8+
+- FFmpeg available on `PATH` (verify with `ffmpeg -version`)
+- Google Chrome when browser-assisted features are enabled
+
+### Installation & Launch
+
+1. Clone the repository and create a virtual environment:
+
+```bash
+git clone https://github.com/toki-plus/ai-ttv-workflow.git
+cd ai-ttv-workflow
+python -m venv venv
+# Windows: venv\Scripts\activate
+# macOS/Linux: source venv/bin/activate
+```
+
+2. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Run the application:
+
+```bash
+python main.py
+```
+
+The first time a browser-assisted feature is used, the application automatically downloads the `chromedriver` matching the installed Chrome version. The top-to-bottom layout of the interface is the recommended workflow: get or enter the script → edit and refine → pick a voice and tune rate/pitch/volume → generate audio and subtitles → configure avatar, fonts, and BGM (enable GPU acceleration on NVIDIA hardware) → render the video and cover.
 
 ## Context
 
@@ -75,50 +111,12 @@ Text input
 
 Core technologies: Python, PyQt5, Edge TTS, Selenium, FFmpeg, and Pillow.
 
-## Quick Start
-
-### Requirements
-
-- Python 3.8+
-- FFmpeg available on `PATH` (verify with `ffmpeg -version`)
-- Google Chrome when browser-assisted features are enabled
-
-### Installation & Launch
-
-1. Clone the repository and create a virtual environment:
-
-```bash
-git clone https://github.com/toki-plus/ai-ttv-workflow.git
-cd ai-ttv-workflow
-python -m venv venv
-# Windows: venv\Scripts\activate
-# macOS/Linux: source venv/bin/activate
-```
-
-2. Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-3. Run the application:
-
-```bash
-python main.py
-```
-
-The first time a browser-assisted feature is used, the application automatically downloads the `chromedriver` matching the installed Chrome version. The top-to-bottom layout of the interface is the recommended workflow: get or enter the script → edit and refine → pick a voice and tune rate/pitch/volume → generate audio and subtitles → configure avatar, fonts, and BGM (enable GPU acceleration on NVIDIA hardware) → render the video and cover.
-
 ## Responsible Use and Limitations
 
 - AI-generated or rewritten content should be reviewed before publication.
 - Browser automation depends on third-party page structures and may require maintenance.
 - Users must have appropriate rights to all text, audio, video, and other media used in the workflow.
 - The current version does not include comprehensive automated tests or CI.
-
-## What This Project Demonstrates
-
-The project demonstrates workflow decomposition, service boundaries, and a human-in-the-loop approach to content automation: script editing, voice selection, and parameter configuration all keep a human decision point, while automation handles only the repetitive transfer and rendering work.
 
 ## 📂 More Projects
 
@@ -132,14 +130,12 @@ The project demonstrates workflow decomposition, service boundaries, and a human
 - [AB-Video-Deduplicator](https://github.com/toki-plus/AB-Video-Deduplicator) — Experimental video re-creation tool based on high-frame-rate blending
 - [netease-downloader](https://github.com/toki-plus/netease-downloader) — Netease Cloud Music desktop downloader: QR login, queue, ID3 tagging
 
+## Get in touch
+
+If this helped you make your first narrated video or spend less time lining up subtitles, I’d appreciate a star. I’m also curious how you make your videos.
+
+My email and other projects are on [my GitHub profile](https://github.com/toki-plus). You’re welcome to email me about working together, too.
+
 ## License
 
 See [LICENSE](./LICENSE).
-
-## Save this project
-
-Star the project to save this narration, subtitle, and rendering workflow for your next video.
-
-## About the author
-
-Explore my other tools, MetaTrader projects, and market research on [Toki’s GitHub profile](https://github.com/toki-plus).
