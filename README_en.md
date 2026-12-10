@@ -6,6 +6,8 @@ Turn a script into a narrated video in one desktop window. Generate a voiceover 
 
 Public Python source. Script assistance, speech synthesis, and video rendering have separate dependencies. Start with the existing demo to see how the steps fit together.
 
+[Quick start](#quick-start) · [Screenshots](#screenshots-and-demo) · [Workflow](#using-the-interface-and-workflow) · [Contact](#contact)
+
 ## Example workflow
 
 Paste a short script you wrote and choose a voice, speaking rate, and volume. Generate the narration and SRT subtitles, listen to the result, then add the author name, avatar, music, and cover before rendering.
@@ -67,6 +69,20 @@ python main.py
 ```
 
 The first time a browser-assisted feature is used, the application automatically downloads the `chromedriver` matching the installed Chrome version. The top-to-bottom layout of the interface is the recommended workflow: get or enter the script → edit and refine → pick a voice and tune rate/pitch/volume → generate audio and subtitles → configure avatar, fonts, and BGM (enable GPU acceleration on NVIDIA hardware) → render the video and cover.
+
+## Using the interface and workflow
+
+### Script and narration
+
+Paste a script and check names, numbers, and pauses before choosing a voice, rate, pitch, and volume. Test a short passage before generating the full narration.
+
+### Subtitles and visuals
+
+Enable SRT output when generating the audio if you want matching timestamps. Rendering reads and reformats the subtitle lines. Choose an avatar and font, enter the author name and subtitle, and add background music if needed.
+
+### Render and inspect outputs
+
+FFmpeg combines the background, narration, and subtitles. Enter a cover title to generate a separate JPG next to the video. Video rendering can continue if the cover fails. The default sizes are 1920 × 1080 for video and 900 × 1200 for the cover.
 
 ## Context
 
@@ -130,11 +146,11 @@ Core technologies: Python, PyQt5, Edge TTS, Selenium, FFmpeg, and Pillow.
 - [AB-Video-Deduplicator](https://github.com/toki-plus/AB-Video-Deduplicator) — Experimental video re-creation tool based on high-frame-rate blending
 - [netease-downloader](https://github.com/toki-plus/netease-downloader) — Netease Cloud Music desktop downloader: QR login, queue, ID3 tagging
 
-## Get in touch
+## Contact
 
-If this helped you make your first narrated video or spend less time lining up subtitles, I’d appreciate a star. I’m also curious how you make your videos.
+If you’re interested in this project, consider giving it a star. Your support encourages me to keep improving it.
 
-My email and other projects are on [my GitHub profile](https://github.com/toki-plus). You’re welcome to email me about working together, too.
+If you’d like to learn more, share feedback, or discuss a collaboration, you can reach me through [my GitHub profile](https://github.com/toki-plus).
 
 ## License
 
