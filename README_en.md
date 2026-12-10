@@ -6,7 +6,19 @@ Turn a script into a narrated video in one desktop window. Generate a voiceover 
 
 Public Python source. Script assistance, speech synthesis, and video rendering have separate dependencies. Start with the existing demo to see how the steps fit together.
 
-[Quick start](#quick-start) · [Screenshots](#screenshots-and-demo) · [Workflow](#using-the-interface-and-workflow) · [Contact](#contact)
+[Background](#context) · [Screenshots](#screenshots-and-demo) · [Workflow](#using-the-interface-and-workflow) · [Quick start](#quick-start) · [Contact](#contact)
+
+## Context
+
+Producing a video from a written script often requires moving text, audio, subtitles, and assets across several tools. The fragmented workflow increases file-management overhead and creates inconsistent content versions.
+
+AI TTV Workflow organizes these steps into a visual pipeline for input, editing, generation, and preview.
+
+## Intended Users
+
+- Operations teams producing knowledge or presenter-style videos
+- Product and technical teams validating text-to-video workflows
+- Creators who need repeatable voice, subtitle, cover, and layout settings
 
 ## Example workflow
 
@@ -33,6 +45,29 @@ Paste a short script you wrote and choose a voice, speaking rate, and volume. Ge
   <br>
   <em>Demo video cover (click the image to watch the full walkthrough).</em>
 </p>
+
+## Capabilities
+
+- **Script intake and refinement**: accept manually entered text or extract a script from a shared video link; AI-assisted rewriting and translation entry points cover dozens of languages, and every rewrite returns to the user for editing and approval
+- **Speech synthesis with fine control**: generate natural voices with Edge TTS across languages and speakers, with adjustable rate, pitch, and volume to match the tone of the content
+- **Synchronized subtitles**: produce SRT subtitles aligned with the generated audio in the same pass — no manual re-timing
+- **Brand visual configuration**: configure a circular avatar, fonts, author name, background music, and video parameters; automatically generate portrait covers for short-video platforms
+- **Rendering with hardware acceleration**: compose audio, video, subtitles, and covers with FFmpeg, with optional NVIDIA NVENC GPU acceleration to shorten render times
+- **Desktop task management**: preview results and monitor task state in a PyQt5 interface; the browser-assisted features automatically download the `chromedriver` matching the installed Chrome version on first use
+
+## Using the interface and workflow
+
+### Script and narration
+
+Paste a script and check names, numbers, and pauses before choosing a voice, rate, pitch, and volume. Test a short passage before generating the full narration.
+
+### Subtitles and visuals
+
+Enable SRT output when generating the audio if you want matching timestamps. Rendering reads and reformats the subtitle lines. Choose an avatar and font, enter the author name and subtitle, and add background music if needed.
+
+### Render and inspect outputs
+
+FFmpeg combines the background, narration, and subtitles. Enter a cover title to generate a separate JPG next to the video. Video rendering can continue if the cover fails. The default sizes are 1920 × 1080 for video and 900 × 1200 for the cover.
 
 ## Quick Start
 
@@ -69,41 +104,6 @@ python main.py
 ```
 
 The first time a browser-assisted feature is used, the application automatically downloads the `chromedriver` matching the installed Chrome version. The top-to-bottom layout of the interface is the recommended workflow: get or enter the script → edit and refine → pick a voice and tune rate/pitch/volume → generate audio and subtitles → configure avatar, fonts, and BGM (enable GPU acceleration on NVIDIA hardware) → render the video and cover.
-
-## Using the interface and workflow
-
-### Script and narration
-
-Paste a script and check names, numbers, and pauses before choosing a voice, rate, pitch, and volume. Test a short passage before generating the full narration.
-
-### Subtitles and visuals
-
-Enable SRT output when generating the audio if you want matching timestamps. Rendering reads and reformats the subtitle lines. Choose an avatar and font, enter the author name and subtitle, and add background music if needed.
-
-### Render and inspect outputs
-
-FFmpeg combines the background, narration, and subtitles. Enter a cover title to generate a separate JPG next to the video. Video rendering can continue if the cover fails. The default sizes are 1920 × 1080 for video and 900 × 1200 for the cover.
-
-## Context
-
-Producing a video from a written script often requires moving text, audio, subtitles, and assets across several tools. The fragmented workflow increases file-management overhead and creates inconsistent content versions.
-
-AI TTV Workflow organizes these steps into a visual pipeline for input, editing, generation, and preview.
-
-## Intended Users
-
-- Operations teams producing knowledge or presenter-style videos
-- Product and technical teams validating text-to-video workflows
-- Creators who need repeatable voice, subtitle, cover, and layout settings
-
-## Capabilities
-
-- **Script intake and refinement**: accept manually entered text or extract a script from a shared video link; AI-assisted rewriting and translation entry points cover dozens of languages, and every rewrite returns to the user for editing and approval
-- **Speech synthesis with fine control**: generate natural voices with Edge TTS across languages and speakers, with adjustable rate, pitch, and volume to match the tone of the content
-- **Synchronized subtitles**: produce SRT subtitles aligned with the generated audio in the same pass — no manual re-timing
-- **Brand visual configuration**: configure a circular avatar, fonts, author name, background music, and video parameters; automatically generate portrait covers for short-video platforms
-- **Rendering with hardware acceleration**: compose audio, video, subtitles, and covers with FFmpeg, with optional NVIDIA NVENC GPU acceleration to shorten render times
-- **Desktop task management**: preview results and monitor task state in a PyQt5 interface; the browser-assisted features automatically download the `chromedriver` matching the installed Chrome version on first use
 
 ## Workflow
 
